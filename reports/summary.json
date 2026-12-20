@@ -1,0 +1,41 @@
+{
+  "prices": "prices_fy2024_25.csv",
+  "period": [
+    "2024-04-01",
+    "2025-03-30"
+  ],
+  "method": "excel",
+  "observations": 172,
+  "risk_free_rate": 0.067,
+  "min_variance": {
+    "return": 0.015178641435237792,
+    "volatility": 0.08510576471542812,
+    "sharpe": -0.6089053865862032,
+    "weights": {
+      "AMZN": 0.104283,
+      "JPM": 0.027772,
+      "JNJ": 0.402019,
+      "ULTRACEMCO.NS": 0.075826,
+      "DRREDDY.NS": 0.175127,
+      "PL=F": 0.086814,
+      "CL=F": 0.125687,
+      "XRP-USD": 0.002471
+    }
+  },
+  "max_sharpe": {
+    "return": 0.45223525787231567,
+    "volatility": 0.20307249354583654,
+    "sharpe": 1.8970331783775642,
+    "weights": {
+      "AMZN": 0.00379,
+      "JPM": 0.327997,
+      "JNJ": 0.0,
+      "ULTRACEMCO.NS": 0.302959,
+      "DRREDDY.NS": 0.0,
+      "PL=F": 0.158223,
+      "CL=F": 0.0,
+      "XRP-USD": 0.207032
+    }
+  },
+  "equal_weight_sharpe": 1.1045865114844464
+}
